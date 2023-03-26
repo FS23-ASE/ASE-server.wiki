@@ -1,4 +1,4 @@
-This project is a server-end web application for a Book E-Commerce website, built using Java and Spring Boot and Gradle to build and deploy a RESTful web service.
+This project is a server-side web application for a Book E-Commerce website, built using Java, Spring Boot, Gradle, and RESTful web services.
 
 ## Motivation
 
@@ -6,15 +6,19 @@ The motivation behind this project is to create a Book E-Commerce website that a
 
 ## Architecture
 
-This project is built using Java and Spring Boot with Gradle REST. It follows a client-server architecture, where the server is responsible for handling user requests and providing appropriate responses.
+This project follows a client-server architecture, where the server is responsible for handling user requests and providing appropriate responses. The server is built using Java and Spring Boot, which provides a robust framework for building web applications. Gradle is used to manage dependencies and build the project. RESTful web services are used to communicate between the client and server.
 
 ## Endpoints
 
 ![REST_Specification](https://user-images.githubusercontent.com/115567656/227723777-3830102e-d12a-4c33-ba00-246e75072988.png)
+
+
 ## Technologies Used
 
-Java
-Spring Boot
-Gradle
-REST
+This project is built using the following technologies:
+
+- Java
+- Spring Boot: a framework that provides a streamlined way to build and deploy web applications
+- Gradle: a build automation tool that simplifies the process of building, testing, and deploying applications
+- RESTful web services: a standard for building web services that communicate over HTTP
 

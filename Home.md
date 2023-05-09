@@ -22,3 +22,21 @@ This project is built using the following technologies:
 - Gradle: a build automation tool that simplifies the process of building, testing, and deploying applications
 - RESTful web services: a standard for building web services that communicate over HTTP
 
+## Database design
+
+User:
+id[long], username[string], email[string], password[string], address[string]
+
+Book:
+id[long], name[string], author[string], description[string], publisher[string], status[bool], image[BLOB], seller_id[long], buyer_id[long]
+
+Cart:
+id[long],books[List<Book>],quantity[int],prices[double],userId[long]
+
+Order:
+id[long], buyerId[long],sellerId[long], books[List{bookId}], amount[double], date[Date], status[String (CANCELLED, SHIPPED, RECEIVED, PAID)]
+
+Contact Form:
+id[long], sender[long], accepter[long], orderId[long], msg[String]
+
+

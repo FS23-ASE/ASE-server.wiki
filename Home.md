@@ -39,4 +39,16 @@ id[long], buyerId[long],sellerId[long], books[List{bookId}], amount[double], dat
 5.Contact Form:
 id[long], sender[long], accepter[long], orderId[long], msg[String]
 
+##Common Question
+Question: How can I list a book for sale on the platform?
+Answer:
+Users need to register and log in to the platform first.
+On the user profile page, they can click on the "Upload Book" button.
+Users need to provide relevant information about the book, such as the title, author, price, etc.
+Users can also choose to upload a photo of the book and provide a description.
+Once the user submits the listing, the system will save the book's information and display it on the platform.
+
+
+
+
 

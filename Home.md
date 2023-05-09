@@ -42,6 +42,7 @@ id[long], sender[long], accepter[long], orderId[long], msg[String]
 ## Common Question
 
 Question: How can I list a book for sale on the platform?
+
 Answer:
 Users need to register and log in to the platform first.
 On the user profile page, they can click on the "Upload Book" button.

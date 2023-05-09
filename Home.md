@@ -40,6 +40,7 @@ id[long], buyerId[long],sellerId[long], books[List{bookId}], amount[double], dat
 id[long], sender[long], accepter[long], orderId[long], msg[String]
 
 ##Common Question
+
 Question: How can I list a book for sale on the platform?
 Answer:
 Users need to register and log in to the platform first.

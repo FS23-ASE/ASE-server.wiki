@@ -24,19 +24,19 @@ This project is built using the following technologies:
 
 ## Database design
 
-User:
+1.User:
 id[long], username[string], email[string], password[string], address[string]
 
-Book:
+2.Book:
 id[long], name[string], author[string], description[string], publisher[string], status[bool], image[BLOB], seller_id[long], buyer_id[long]
 
-Cart:
+3.Cart:
 id[long],books[List<Book>],quantity[int],prices[double],userId[long]
 
-Order:
+4.Order:
 id[long], buyerId[long],sellerId[long], books[List{bookId}], amount[double], date[Date], status[String (CANCELLED, SHIPPED, RECEIVED, PAID)]
 
-Contact Form:
+5.Contact Form:
 id[long], sender[long], accepter[long], orderId[long], msg[String]
 
 

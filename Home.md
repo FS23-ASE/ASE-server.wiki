@@ -39,7 +39,7 @@ id[long], buyerId[long],sellerId[long], books[List{bookId}], amount[double], dat
 5.Contact Form:
 id[long], sender[long], accepter[long], orderId[long], msg[String]
 
-##Common Question
+## Common Question
 
 Question: How can I list a book for sale on the platform?
 Answer:

@@ -53,7 +53,7 @@ id[long], sender[long], accepter[long], orderId[long], msg[String]
 
 
 ## Logging and Error Handling
-Logging: A logging framework, Log4j, is used to record critical operations and error logs for troubleshooting and system performance monitoring.
+Logging: A logging framework, Logback, is used to record critical operations and error logs for troubleshooting and system performance monitoring.
 
 Error Handling: A unified error handling mechanism is implemented to capture, log, and return appropriate error responses for exceptional cases, providing user-friendly interface feedback.
 

@@ -10,7 +10,9 @@ This project follows a client-server architecture, where the server is responsib
 
 ## Endpoints
 
-![REST_Specification](https://user-images.githubusercontent.com/115567656/227723777-3830102e-d12a-4c33-ba00-246e75072988.png)
+<img width="621" alt="restful1" src="https://github.com/FS23-ASE/ASE-server/assets/116545176/43a30f03-c668-4395-a288-02220b9a1dd8">
+<img width="622" alt="restful2" src="https://github.com/FS23-ASE/ASE-server/assets/116545176/91804101-b5e3-4641-84c1-87ec46504781">
+
 
 
 ## Technologies Used

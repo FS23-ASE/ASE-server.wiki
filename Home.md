@@ -30,7 +30,11 @@ This project is built using the following technologies:
 - Gradle: a build automation tool that simplifies the process of building, testing, and deploying applications
 - RESTful web services: a standard for building web services that communicate over HTTP
 
-## Database design
+## Database management
+
+ORM Framework: An ORM (Object-Relational Mapping) framework,Spring Data JPA, is used to simplify database operations and handle the mapping and persistence of objects to the database.
+
+Relational Database: User, book, cart, order and contact form data are stored in a relational database.
 
 1.User:
 id[long], username[string], email[string], password[string], address[string]
@@ -46,6 +50,12 @@ id[long], buyerId[long],sellerId[long], books[List{Book}], amount[double], date[
 
 5.Contact Form:
 id[long], sender[long], accepter[long], orderId[long], msg[String]
+
+
+## Logging and Error Handling
+Logging: A logging framework, Log4j, is used to record critical operations and error logs for troubleshooting and system performance monitoring.
+
+Error Handling: A unified error handling mechanism is implemented to capture, log, and return appropriate error responses for exceptional cases, providing user-friendly interface feedback.
 
 ## Common Question
 

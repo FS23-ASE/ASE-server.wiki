@@ -36,7 +36,7 @@ id[long], name[string], author[string], description[string], publisher[string], 
 id[long],books[List<Book>],quantity[int],prices[double],userId[long]
 
 4.Order:
-id[long], buyerId[long],sellerId[long], books[List{bookId}], amount[double], date[Date], status[String (CANCELLED, SHIPPED, RECEIVED, PAID)]
+id[long], buyerId[long],sellerId[long], books[List{Book}], amount[double], date[Date], status[String (CANCELLED, SHIPPED, RECEIVED, PAID)]
 
 5.Contact Form:
 id[long], sender[long], accepter[long], orderId[long], msg[String]

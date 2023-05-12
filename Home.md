@@ -1,5 +1,16 @@
 This project is a server-side web application for a Book E-Commerce website, built using Java, Spring Boot, Gradle, and RESTful web services.
 
+## Idea
+The idea of the project is to create a comprehensive online platform for the trading of second-hand books. This platform will connect book buyers and sellers, providing them with a user-friendly and convenient marketplace to engage in book transactions.
+
+The key features of the website will include:
+
+User Registration and Profiles: Users will be able to create accounts and customize their profiles.
+
+Book Listing and Search: Sellers can list their used books with details such as title, author, condition, and price. Buyers can search for books based on various criteria such as category.
+
+Communication and Messaging: The platform will feature a messaging system that enables direct communication between buyers and sellers. This allows for negotiation, clarification of book details, and coordination of shipping or meet-up arrangements.
+
 ## Motivation
 
 1.Convenience: A second-hand book trading website offers readers a convenient platform to buy and sell books online. This means they can search, browse, and purchase used books anytime, anywhere, without the need to visit physical bookstores or markets.

@@ -42,6 +42,21 @@ This project follows a client-server architecture, where the server is responsib
 
 
 
+## Docker
+The setup relies on the Docker.Please make sure you have downloaded it.Also,you can download docker compose using homebrew
+by running: brew install docker-compose
+
+## How to run it
+To quickly build and test the docker images, a docker-compose.yml file is in the root directory. 
+In the root directory, start the deployment with:
+```bash
+docker compose up
+```
+To stop them, run:
+```bash
+docker compose down
+```
+
 ## Technologies Used
 
 This project is built using the following technologies:
